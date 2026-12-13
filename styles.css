@@ -10,11 +10,9 @@ h1 {
 }
 
 header {
-  padding: 1.5rem 2rem;
-  border-bottom: 1px solid #1A1A1A;
-  background-color: chocolate;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid #1a1a1a;
 }
-
 
 nav a {
     color: #5b9b8e;
