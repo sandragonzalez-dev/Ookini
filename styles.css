@@ -1,21 +1,33 @@
 body {
     background-color: #f2f0eb;
     font-family: Georgia, serif;
-    color: #1a1a1a;
-}
-
-h1 {
-    color: #5b9b8e;
-    font-size: 2.5rem;
+    color: #1B2845;
 }
 
 header {
+    max-width: 800px;
+    margin: 0 auto;
     padding: 1.5rem 2rem;
-    border-bottom: 1px solid #1a1a1a;
+    border-bottom: 3px solid #D6491E;
+    text-align: center;
+}
+
+h1 {
+    color: #D6491E;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
 }
 
 nav a {
-    color: #5b9b8e;
+    color: #6E8C84;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 main {
@@ -24,37 +36,50 @@ main {
     margin: 0 auto;
 }
 
+#nosotros {
+    background-color: #A3BDB1;
+    padding: 2rem;
+    border-radius: 6px;
+    margin-bottom: 2.5rem;
+}
+
 .metodo-titulo {
     font-size: 1.1rem;
     letter-spacing: 0.05em;
     text-transform: uppercase;
     margin-bottom: 0.25rem;
-    color: #5b9b8e;
+    color: #6E8C84;
 }
 
 .precio {
     font-weight: bold;
-    color: #5b9b8e;
+    color: #6E8C84;
 }
 
 footer {
-    padding: 3rem 2rem;
-    border-top: 1px solid #1a1a1a;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    border-top: 3px solid #D6491E;
+    text-align: right;
 }
+
 #contador-tazas {
     font-size: 1.5rem;
     font-weight: bold;
-    color: #5b9b8e;
+    color: #6E8C84;
 }
 
 #boton-reservar {
     display: block;
-    margin-top: 1rem;
-    padding: 0.5rem 1.25rem;
-    background-color: #5b9b8e;
-    color: #f2f0ea;
-    border: none;
+    margin: 1.5rem auto 0 auto;
+    padding: 0.75rem 2rem;
+    background-color: #ECE1CC;
+    color: #1B2845;
+    border: 2px solid #D6491E;
+    border-radius: 4px;
     font-family: Georgia, serif;
-    font-size: 1rem;
+    font-size: 1.05rem;
+    font-weight: bold;
     cursor: pointer;
 }
