@@ -52,6 +52,8 @@ main {
 }
 
 .precio {
+    display: block;
+    text-align: right;
     font-weight: bold;
     color: #D6491E;
 }
@@ -62,6 +64,11 @@ footer {
     padding: 2rem;
     border-top: 3px solid #D6491E;
     text-align: right;
+}
+
+#reservas {
+    text-align: center;
+    margin-top: 2.5rem;
 }
 
 #contador-tazas {
